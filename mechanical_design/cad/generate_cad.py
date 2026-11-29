@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Parametric 3D CAD Generator for LepiLED DIY Maxi Switch using build123d.
+Parametric 3D CAD Generator for MothBeacon using build123d.
 
 Key features and automated verification gates:
   - Committed JLCPCB 36.0 x 46.0 x 1.6 mm driver_pcb mounted vertically on the +X core face.
@@ -27,7 +27,7 @@ import build123d as bd
 import numpy as np
 import trimesh
 
-from params import LepiLEDParams
+from params import MothBeaconParams
 
 
 SMD_PACKAGE_DIMS: dict[str, tuple[float, float, float]] = {
@@ -111,7 +111,7 @@ def _radial_bore_oring_cut(r_bore: float, r_groove: float, z_flat: float, flat_w
     return c_main.fuse(c_ramp)
 
 
-def build_cap_bot(p: LepiLEDParams) -> bd.Part:
+def build_cap_bot(p: MothBeaconParams) -> bd.Part:
     """
     MECH-CAP-BOT — Compact Tapered Funnel Nosecone with Open Chimney Inlet (Z = 0.0 .. 34.0 mm):
       - 44.4-deg cone Ø40.0 -> Ø71.0 mm (Z = 0.0 .. 15.8) + Ø71.0 collar (15.8 .. 31.7) + 45-deg watershed top bevel (31.7 .. 34.0)
@@ -185,7 +185,7 @@ def build_cap_bot(p: LepiLEDParams) -> bd.Part:
     return part
 
 
-def build_top_base(p: LepiLEDParams) -> bd.Part:
+def build_top_base(p: MothBeaconParams) -> bd.Part:
     """
     MECH-TOP-BASE — Top-Head Electronics Chassis (Z = 120.0 .. 220.5 mm, prints upright):
       - Lower Ø71.0 mm shroud collar (MECH-GASKET-2 + ±Y 9.0 x 7.5 mm JST-XH wire slots)
@@ -506,7 +506,7 @@ def build_top_base(p: LepiLEDParams) -> bd.Part:
     return part
 
 
-def build_cap_top(p: LepiLEDParams) -> bd.Part:
+def build_cap_top(p: MothBeaconParams) -> bd.Part:
     """
     MECH-CAP-TOP — White Umbrella Rain Bell (Z = 171.0 .. 257.0 mm, prints upright, zero roof or collar holes):
       - Ø118.0 mm eaves w/ support-free 1.4 mm underside drip kerf, 4x M3x5.0 inserts at R = 51.0 mm,
@@ -677,7 +677,7 @@ def build_cap_top(p: LepiLEDParams) -> bd.Part:
     return part
 
 
-def build_cable_clamp_half(p: LepiLEDParams, side: float = 1.0) -> bd.Part:
+def build_cable_clamp_half(p: MothBeaconParams, side: float = 1.0) -> bd.Part:
     """
     MECH-CABLE-CLAMP — Fixed Compressing +Y Split Cable Clamp (one half; exported as pre-mirrored L+R pair):
       - 1.2 mm axial flange standoff (Y = 48.2 mm vs +Y boss Y = 47.0 mm) so 45-deg wedges actually drive radial squeeze
@@ -741,7 +741,7 @@ def build_cable_clamp_half(p: LepiLEDParams, side: float = 1.0) -> bd.Part:
     return full & half_mask
 
 
-def build_plug_top(p: LepiLEDParams) -> bd.Part:
+def build_plug_top(p: MothBeaconParams) -> bd.Part:
     """
     MECH-PLUG-TOP — Open-Chimney Ventilated Rain Finial (Z = 281.5 .. 323.0 mm, exported pre-flipped onto Z = 0):
       - 4 chamfered (C1.2) corner legs slipping 23.5 mm inside 26 x 26 mm Al bore, cross-pinned by top M4 x 50 mm bolt
@@ -858,7 +858,7 @@ def build_plug_top(p: LepiLEDParams) -> bd.Part:
     return part
 
 
-def build_cord_spool(p: LepiLEDParams) -> bd.Part:
+def build_cord_spool(p: MothBeaconParams) -> bd.Part:
     """
     Symmetric 6.0 mm flanged M4 bail spool (2x printed flat alongside MECH-PLUG-TOP via breakaway bed tabs):
       - Ø4.4 mm slip bore over top M4 x 50 mm stainless cross-bolt outside ±X walls of 30 mm Al core
@@ -882,7 +882,7 @@ def build_cord_spool(p: LepiLEDParams) -> bd.Part:
     return bd.revolve(sk_sp.sketch, axis=bd.Axis.Z, revolution_arc=360.0)
 
 
-def build_drill_jig(p: LepiLEDParams) -> bd.Part:
+def build_drill_jig(p: MothBeaconParams) -> bd.Part:
     """
     MECH-DRILL-JIG — Compact 35 mm Dual-Datum Snap-On Center-Punch End-Cap Guide:
       - ASA-tolerant 30.7 mm U-channel w/ 45-deg diamond corner reliefs & narrow 0.35 mm triangular crush ridges (30.00 mm span!)
@@ -952,7 +952,7 @@ def build_drill_jig(p: LepiLEDParams) -> bd.Part:
     return jig.translate((0.0, 0.0, -bb.min.Z))
 
 
-def build_usbc_cable(p: LepiLEDParams) -> bd.Part:
+def build_usbc_cable(p: MothBeaconParams) -> bd.Part:
     """
     Model BOTH internal curved Ø2.8 mm StarTech USB-C cable (from +X 90-deg plug -> +Y cable clamp)
     AND external gravity drip loop -> flexible +Y eaves C-clip -> upward routing!
@@ -1033,7 +1033,7 @@ def build_usbc_cable(p: LepiLEDParams) -> bd.Part:
     return bd.Compound([cab_int, cab_mid, cab_ext])
 
 
-def _load_populated_smd_solids(p: LepiLEDParams) -> list[bd.Shape]:
+def _load_populated_smd_solids(p: MothBeaconParams) -> list[bd.Shape]:
     """
     Read ALL 48 populated SMD centroids & KiCad rotations from committed driver_pcb.kicad_pcb,
     mapped into the +X vertical top-bay pose:
@@ -1065,7 +1065,7 @@ def _load_populated_smd_solids(p: LepiLEDParams) -> list[bd.Shape]:
     return solids
 
 
-def build_assembly_parts(p: LepiLEDParams, core_w_override: float | None = None,
+def build_assembly_parts(p: MothBeaconParams, core_w_override: float | None = None,
                          glass_id_override: float | None = None, glass_od_override: float | None = None,
                          glass_length_override: float | None = None) -> dict[str, bd.Shape]:
     """Build complete physical assembly including 10 brass inserts, 10 M3 screws, 2 M4x50 SS bolts, 48 SMDs & USB-C cable."""
@@ -1309,7 +1309,7 @@ def _raycast_mesh_numpy(mesh: trimesh.Trimesh, origins: np.ndarray, dirs: np.nda
     return np.asarray(hit_locs), np.asarray(hit_idx, dtype=int)
 
 
-def check_shell_raycast_breaches(out_dir: Path, p: LepiLEDParams) -> dict[str, dict | bool]:
+def check_shell_raycast_breaches(out_dir: Path, p: MothBeaconParams) -> dict[str, dict | bool]:
     """Exterior-to-interior ray-cast breach & bulkhead checks on assembly-coordinate meshes in parts_stl/."""
     comp_dir = out_dir / "parts_stl"
     results: dict[str, dict | bool] = {}
@@ -1431,7 +1431,7 @@ def check_shell_raycast_breaches(out_dir: Path, p: LepiLEDParams) -> dict[str, d
     return results
 
 
-def check_fastener_seat_bearing(cap_bot: bd.Part, top_base: bd.Part, cap_top: bd.Part, p: LepiLEDParams) -> dict[str, dict | bool]:
+def check_fastener_seat_bearing(cap_bot: bd.Part, top_base: bd.Part, cap_top: bd.Part, p: MothBeaconParams) -> dict[str, dict | bool]:
     results: dict[str, dict | bool] = {}
 
     # 1. cap_bot DIN 912 M4 x 50 cross-bolt bearing faces at |X| = 21.0 mm (Z = 11.5 mm; Ø7.0 head on +X, captive 7.0 AF nyloc on -X)
@@ -1595,7 +1595,7 @@ def export_and_verify_stl(shape: bd.Shape, step_path: Path, stl_path: Path) -> d
     }
 
 
-def check_kinematic_insertion(assy: dict[str, bd.Shape], p: LepiLEDParams) -> dict[str, dict | bool]:
+def check_kinematic_insertion(assy: dict[str, bd.Shape], p: MothBeaconParams) -> dict[str, dict | bool]:
     top_base = assy["top_base"]
     cap_top = assy["cap_top"]
     r_port = p.top_base_port_od / 2.0
@@ -1702,7 +1702,7 @@ def main() -> None:
     out_dir = Path(__file__).resolve().parent
     pcb_path = out_dir.parents[1] / "pcb_design" / "driver_pcb" / "driver_pcb.kicad_pcb"
 
-    p_fdm = LepiLEDParams(process="FDM")
+    p_fdm = MothBeaconParams(process="FDM")
     (out_dir / "cad_params.json").write_text(json.dumps(p_fdm.to_dict(), indent=2) + "\n")
 
     assy_nom = build_assembly_parts(p_fdm)
@@ -1754,7 +1754,7 @@ def main() -> None:
         bd.export_stl(shp, str(comp_dir / f"{name}.stl"), tolerance=0.02, angular_tolerance=0.08)
 
     assy_compound = bd.Compound(list(assy_nom.values()))
-    bd.export_step(assy_compound, str(out_dir / "lepiled_assembly.step"))
+    bd.export_step(assy_compound, str(out_dir / "mothbeacon_assembly.step"))
 
     # All 6 exported print STLs sit flat on Z = 0 with +Z UP (0 manual slicer rotation required!).
     # Only the intentional round Ø6.50 mm SW1 bore & 0.50 mm debossed visor legend are allowed >46 deg; everywhere else <= 1.0 mm^2!

@@ -1,6 +1,6 @@
 <div align="center">
 
-# LepiLED DIY Maxi Switch
+# MothBeacon
 
 **Open-source, fanless DIY moth lamp powered by 20 V USB-C PD**
 
@@ -18,7 +18,7 @@
 
 ---
 
-An open-source DIY implementation of Gunnar Brehm's *LepiLED* moth lamp ([Brehm, 2017, *Nota Lepidopterologica* 40(1): 87–108](https://doi.org/10.3897/nl.40.11887)), designed for unattended funnel traps and open-sheet moth trapping. Powered from any 45 W+ USB-C PD laptop charger or 20 V USB-C PD power bank.
+**MothBeacon** is an independent, open-source DIY moth lamp inspired by Gunnar Brehm's *LepiLED* ([Brehm, 2017, *Nota Lepidopterologica* 40(1): 87–108](https://doi.org/10.3897/nl.40.11887)), designed for unattended funnel traps and open-sheet moth trapping. Powered from any 45 W+ USB-C PD laptop charger or 20 V USB-C PD power bank. *(Independent open-source hardware; not affiliated with or endorsed by Gunnar Brehm / LepiLED.)*
 
 ## Key Features
 
@@ -34,14 +34,14 @@ An open-source DIY implementation of Gunnar Brehm's *LepiLED* moth lamp ([Brehm,
   <tr>
     <td align="center" width="52%">
       <a href="mechanical_design/cad/assembly_iso.png">
-        <img src="mechanical_design/cad/assembly_iso.png" alt="LepiLED Dual-Angle Isometric Assembly" height="440" />
+        <img src="mechanical_design/cad/assembly_iso.png" alt="MothBeacon Dual-Angle Isometric Assembly" height="440" />
       </a>
       <br />
       <sub><b>3D Assembly (323.0 mm body; ~588 g White ASA)</b> — Left: <code>+Y</code> compressing cable clamp, 20 mm drip loop, elastic eaves C-clip, and upward 2.0 m USB-C lead. Right: <code>-X</code> recessed draining switch cove under visor brow with debossed OFF / UV / ALL labels and tactile 0/1/2 ribs, 45° rain bell, ventilated finial with wire bail, and Ø40→71 × 34.0 mm bottom nosecone.</sub>
     </td>
     <td align="center" width="48%">
       <a href="mechanical_design/cad/assembly_section_xz.png">
-        <img src="mechanical_design/cad/assembly_section_xz.png" alt="LepiLED XZ Cross-Section" height="440" />
+        <img src="mechanical_design/cad/assembly_section_xz.png" alt="MothBeacon XZ Cross-Section" height="440" />
       </a>
       <br />
       <sub><b>XZ Cross-Section</b> — Open 26 mm bare mill-finish aluminum cooling chimney from bottom nosecone tip to ventilated rain finial, M4 × 50 mm stainless cross-bolts, epoxy-bonded 20 mm Cu DTP stars inside the 86 mm XT PMMA window, <code>+X</code> vertical <code>driver_pcb</code> with captive 15×15 mm thermal bridge, and <code>-X</code> recessed <code>SW1</code> toggle cove.</sub>
@@ -74,7 +74,7 @@ An open-source DIY implementation of Gunnar Brehm's *LepiLED* moth lamp ([Brehm,
 
 <p align="center">
   <a href="circuit_design/schematic.pdf">
-    <img src="circuit_design/schematic.png" alt="LepiLED Complete Circuit Schematic" width="100%" />
+    <img src="circuit_design/schematic.png" alt="MothBeacon Complete Circuit Schematic" width="100%" />
   </a>
   <br />
   <sub>Click to open the full vector <a href="circuit_design/schematic.pdf">schematic.pdf</a> (KiCad 10, 0 ERC violations).</sub>
@@ -134,5 +134,5 @@ Run `python3 verify_all.py --check` to verify all gates, SHA-256 freshness hashe
 | **Build Guides & Process** | [ASSEMBLY_GUIDE.md](docs/ASSEMBLY_GUIDE.md) · [BOM.md](bom/BOM.md) · [BLOCKERS.md](docs/BLOCKERS.md) *(pre-order checklist)* · [CHANGE_CHECKLIST.md](docs/CHANGE_CHECKLIST.md) · [DESIGN_DECISIONS.md](docs/DESIGN_DECISIONS.md) *(revision changelog & rationale)* · [verify_all.py](verify_all.py) |
 | **Electronics & SPICE** | [schematic.pdf](circuit_design/schematic.pdf) · [ELECTRONICS_ARCHITECTURE.md](docs/ELECTRONICS_ARCHITECTURE.md) · [COMPONENT_IDS.csv](circuit_design/COMPONENT_IDS.csv) · [INTERFACE_CONTRACT.md](circuit_design/INTERFACE_CONTRACT.md) · [run_simulations.py](circuit_design/sim/run_simulations.py) |
 | **Driver PCB & PCBA** | [PCB_SUMMARY.md](pcb_design/PCB_SUMMARY.md) · [driver_pcb_gerbers.zip](pcb_design/gerbers/driver_pcb/driver_pcb_gerbers.zip) · [assembly_map.pdf](pcb_design/driver_pcb/renders/assembly_map.pdf) · [driver_pcb_bom_pcba_hybrid.csv](pcb_design/driver_pcb_bom_pcba_hybrid.csv) · [driver_pcb_cpl_hybrid.csv](pcb_design/driver_pcb_cpl_hybrid.csv) · [driver_pcb_diy_hand_solder.csv](pcb_design/driver_pcb_diy_hand_solder.csv) |
-| **3D Print & Mechanical** | [MECHANICAL_DESIGN.md](mechanical_design/MECHANICAL_DESIGN.md) · [CLEARANCE_VERIFICATION.md](mechanical_design/CLEARANCE_VERIFICATION.md) · [mech_cap_bot.step](mechanical_design/cad/mech_cap_bot.step) · [mech_top_base.step](mechanical_design/cad/mech_top_base.step) · [mech_cable_clamp.step](mechanical_design/cad/mech_cable_clamp.step) · [mech_cap_top.step](mechanical_design/cad/mech_cap_top.step) · [mech_plug_top.step](mechanical_design/cad/mech_plug_top.step) · [mech_drill_jig.step](mechanical_design/cad/mech_drill_jig.step) · [lepiled_assembly.step](mechanical_design/cad/lepiled_assembly.step) |
+| **3D Print & Mechanical** | [MECHANICAL_DESIGN.md](mechanical_design/MECHANICAL_DESIGN.md) · [CLEARANCE_VERIFICATION.md](mechanical_design/CLEARANCE_VERIFICATION.md) · [mech_cap_bot.step](mechanical_design/cad/mech_cap_bot.step) · [mech_top_base.step](mechanical_design/cad/mech_top_base.step) · [mech_cable_clamp.step](mechanical_design/cad/mech_cable_clamp.step) · [mech_cap_top.step](mechanical_design/cad/mech_cap_top.step) · [mech_plug_top.step](mechanical_design/cad/mech_plug_top.step) · [mech_drill_jig.step](mechanical_design/cad/mech_drill_jig.step) · [mothbeacon_assembly.step](mechanical_design/cad/mothbeacon_assembly.step) |
 | **Parts Data & Datasheets** | [bom.csv](bom/bom.csv) · [MECH_PARTS.csv](mechanical_design/MECH_PARTS.csv) · [datasheets_summary.md](datasheets/datasheets_summary.md) |

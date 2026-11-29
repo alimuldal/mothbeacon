@@ -1,4 +1,4 @@
-# LepiLED DIY Maxi Switch — Assembly & Bring-Up Guide
+# MothBeacon — Assembly & Bring-Up Guide
 
 ## 1. Pre-Assembly Safety & Ordering Checklist
 

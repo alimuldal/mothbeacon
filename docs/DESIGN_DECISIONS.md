@@ -1,6 +1,6 @@
-# LepiLED DIY Maxi Switch — Engineering Design Decisions & Review Log
+# MothBeacon — Engineering Design Decisions & Review Log
 
-This document tracks the architectural evolution of the open-source DIY fanless "Maxi Switch" LepiLED moth lamp, including every major finding from all five independent adversarial hardware reviews, the user's design inputs, and the resulting engineering decisions locked into **Rev 4.8**.
+This document tracks the architectural evolution of the **MothBeacon** open-source DIY fanless moth lamp (developed under the earlier working title *"LepiLED DIY Maxi Switch"*, inspired by Brehm 2017), including every major finding from all five independent adversarial hardware reviews, the user's design inputs, and the resulting engineering decisions locked into **Rev 4.8**.
 
 ---
 

@@ -24,7 +24,7 @@ circuit_design/sim/outputs/*.log
 
 # Regenerable CAD render scratch & duplicate/oversized meshes
 mechanical_design/cad/parts_stl/
-mechanical_design/cad/lepiled_assembly.stl
+mechanical_design/cad/mothbeacon_assembly.stl
 mechanical_design/cad/mech_lid_bot_sls.step
 mechanical_design/cad/mech_lid_bot_sls.stl
 

@@ -1,4 +1,4 @@
-# LepiLED DIY Maxi Switch — Driver PCB Summary
+# MothBeacon — Driver PCB Summary
 
 The lamp uses a single custom 2-layer Lead-Free HASL PCB (`driver_pcb`, `36.0 × 46.0 mm`), authored in KiCad 10 and verified with automated ERC, DRC (`--refill-zones --schematic-parity --severity-all`), post-export RS-274X Gerber audits, PCBA CSV parity checks, and 3D raytraced renders. The LEDs mount off-board on pre-mounted `20 mm` Copper DTP LED stars.
 
@@ -20,7 +20,7 @@ The lamp uses a single custom 2-layer Lead-Free HASL PCB (`driver_pcb`, `36.0 ×
 - **2-Reel Hybrid Lead-Free HASL PCBA:** JLCPCB populates all `41` fine-pitch and `0603`/`0805`/`SOT-23`/`SOIC-8` SMDs using `20` Basic reels (`U4 = LM393DR2G C7955`, `U5 = Changjing CJ431 C3113`, `Q2/Q3 = 2N7002 C8545`, `D9/D10 = SS34 C8678`, `D12 = KT-0603R C2286`, `D15/D16 = BAV99 C2500`, `R19 = 220 kΩ C22961`, `R24 = 10.0 Ω C17415`, `C16 = 100 nF C14663`, and standard Basic passives) plus `2` Extended reels (`U1/U2 = AL8860WT-7 C125330` and `U3 = CH224A C42459160`). All `41` CPL rotations (including `U3 = 270°`) are verified against JLCPCB's 3D viewer, and `driver_pcb_bom_pcba_hybrid.csv` uses JLCPCB's `JLCPCB Part #` column header. The `7` large 2-pad SMDs (`F1` `1206` Littelfuse `046801.5NRHF`, `D11` `SMB` Littelfuse `SMBJ22A`, `L1/L2` `6045` Bourns `SRN6045-680M`, `R3/R4` `1206` Bourns `CRL1206-FW-R300ELF`, `R7` `2512` Vishay `CRCW25121R00FKEG`) and `4` THT headers (`J1..J4`) are hand-soldered from one Farnell UK basket alongside `SW1` and `SW1_BOOT`. Optional `D13/D14` use paste-free DNP footprints (`D_SOD-323_DNP`).
 - **Isolated `M3` Mounting Holes:** `H1..H4` are `M3` (`Ø3.20 mm` NPTH) with circular `r = 3.10 mm` (`Ø6.20 mm`) `F.Cu` and `B.Cu` keepouts — Gerber-verified `>= 3.609 mm` on `F.Cu` (clearing `Ø7.0 mm` `M3` nylon insulating washers) and `>= 3.085 mm` on `B.Cu`. `J1` GND pins (`A1/A12/B1/B12`) connect directly to shield tabs `SH1/SH2`.
 - **Power-Stage Layout:** Unbroken `B.Cu` GND plane under `U1/U2/D9/D10/L1/L2/R3/R4/C2/C3/C8/C9`; local `C8`/`C9` decoupling beside `U1.5`/`U2.5`; Kelvin `VIN` and `SET` sense traces at `R3`/`R4`; zero-stub `F1 → D11` TVS routing; `Ø0.40 mm` signal drills on `J1`; `2.10 × 3.30 mm` `U3` EPAD with segmented paste and perimeter thermal vias; and four bare HASL `1.0 mm` bench test pads (`TP1..TP4`: `VIN_20V`, `V_REF`, `UVLO_OK`, `GND`).
-- **Back Silkscreen:** Includes connector pinout legends (`1:UV+ 2:UV-`, `1:VIS+ 2:VIS-`, `1:UV 2:GND 3:VIS`) and an Emperor-moth (*Saturnia pavonia*) graphic. Select *"Remove order number"* at JLCPCB checkout.
+- **Back Silkscreen:** Includes `MOTHBEACON 20V-PD`, connector pinout legends (`1:UV+ 2:UV-`, `1:VIS+ 2:VIS-`, `1:UV 2:GND 3:VIS`), and an Emperor-moth (*Saturnia pavonia*) graphic. Select *"Remove order number"* at JLCPCB checkout.
 
 ## 3. Visual Outputs
 

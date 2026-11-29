@@ -1,4 +1,4 @@
-# LepiLED DIY Maxi Switch — Mechanical & Thermal Design
+# MothBeacon — Mechanical & Thermal Design
 
 ## 1. Enclosure & Open-Chimney Cooling Architecture
 
@@ -58,5 +58,5 @@ All `8/8` vertical UK-night (`<= 22 °C`) and `12/12` vertical `15–30 °C` Rea
 ## 3. CAD Files & Renders
 
 - **Parametric Generator & Audit:** [params.py](cad/params.py), [cad_params.json](cad/cad_params.json), [generate_cad.py](cad/generate_cad.py), [cad_verification.json](cad/cad_verification.json)
-- **6 Support-Free 3D-Printable Parts (`Z = 0` Print-Ready STL / STEP):** [mech_cap_bot.stl](cad/mech_cap_bot.stl) ([STEP](cad/mech_cap_bot.step)), [mech_top_base.stl](cad/mech_top_base.stl) ([STEP](cad/mech_top_base.step)), [mech_cable_clamp.stl](cad/mech_cable_clamp.stl) ([STEP](cad/mech_cable_clamp.step), *pre-mirrored L+R pair*), [mech_cap_top.stl](cad/mech_cap_top.stl) ([STEP](cad/mech_cap_top.step)), [mech_plug_top.stl](cad/mech_plug_top.stl) ([STEP](cad/mech_plug_top.step)), [mech_drill_jig.stl](cad/mech_drill_jig.stl) ([STEP](cad/mech_drill_jig.step)), [lepiled_assembly.step](cad/lepiled_assembly.step)
+- **6 Support-Free 3D-Printable Parts (`Z = 0` Print-Ready STL / STEP):** [mech_cap_bot.stl](cad/mech_cap_bot.stl) ([STEP](cad/mech_cap_bot.step)), [mech_top_base.stl](cad/mech_top_base.stl) ([STEP](cad/mech_top_base.step)), [mech_cable_clamp.stl](cad/mech_cable_clamp.stl) ([STEP](cad/mech_cable_clamp.step), *pre-mirrored L+R pair*), [mech_cap_top.stl](cad/mech_cap_top.stl) ([STEP](cad/mech_cap_top.step)), [mech_plug_top.stl](cad/mech_plug_top.stl) ([STEP](cad/mech_plug_top.step)), [mech_drill_jig.stl](cad/mech_drill_jig.stl) ([STEP](cad/mech_drill_jig.step)), [mothbeacon_assembly.step](cad/mothbeacon_assembly.step)
 - **Renders & Thermal Plots:** [assembly_iso.png](cad/assembly_iso.png), [assembly_section_xz.png](cad/assembly_section_xz.png), [assembly_section_yz.png](cad/assembly_section_yz.png), [cap_bot_detail.png](cad/cap_bot_detail.png), [top_base_detail.png](cad/top_base_detail.png), [cap_top_detail.png](cad/cap_top_detail.png), [thermal_margins.png](thermal/thermal_margins.png), [thermal_ambient_sweep.png](thermal/thermal_ambient_sweep.png), [thermal_network_comparison.png](thermal/thermal_network_comparison.png)

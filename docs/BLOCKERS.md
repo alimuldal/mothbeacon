@@ -1,4 +1,4 @@
-# LepiLED DIY Maxi Switch — Pre-Order & Build Checklist
+# MothBeacon — Pre-Order & Build Checklist
 
 All automated electrical, PCB/Gerber, SPICE, 8-node thermal, CAD, and BOM verification gates pass via `python3 verify_all.py --check`. For the revision history and design rationale, see [DESIGN_DECISIONS.md](DESIGN_DECISIONS.md); for the change-propagation procedure, see [CHANGE_CHECKLIST.md](CHANGE_CHECKLIST.md).
 

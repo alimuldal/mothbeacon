@@ -1,4 +1,4 @@
-# LepiLED Repository Engineering Rules
+# MothBeacon Repository Engineering Rules
 
 These rules apply unconditionally to all edits, simulations, CAD rebuilds, figures, BOM updates, and documentation changes in this repository.
 

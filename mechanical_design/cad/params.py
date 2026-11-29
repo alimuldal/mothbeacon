@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Parametric Mechanical Specification & Clearance Audit — LepiLED DIY Maxi Switch.
+Parametric Mechanical Specification & Clearance Audit — MothBeacon.
 
 Single source of truth for all mechanical dimensions, tolerances, drill coordinates,
 O-ring gland calculations, and clearance assertions. Written to cad_params.json.
@@ -16,7 +16,7 @@ from typing import Literal
 
 
 @dataclass(frozen=True)
-class LepiLEDParams:
+class MothBeaconParams:
     process: Literal["FDM", "SLS"] = "FDM"
 
     # 1. Bottom Tapered Funnel Nosecone (MECH-CAP-BOT: Z = 0.0 .. 34.0 mm, open screened chimney inlet)
@@ -531,7 +531,7 @@ class LepiLEDParams:
 
 
 if __name__ == "__main__":
-    p = LepiLEDParams()
+    p = MothBeaconParams()
     out_path = Path(__file__).with_name("cad_params.json")
     data = p.to_dict()
     out_path.write_text(json.dumps(data, indent=2) + "\n")

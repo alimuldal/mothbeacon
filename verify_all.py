@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Master End-to-End Verification & SSOT Rebuild Runner for LepiLED DIY Maxi Switch.
+Master End-to-End Verification & SSOT Rebuild Runner for MothBeacon.
 
 Usage:
   python3 verify_all.py --check    # Fast verification of ALL gates, SHA-256 freshness & doc parity
@@ -297,7 +297,7 @@ def check_all() -> int:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="LepiLED Master SSOT Rebuild & Verification Gate")
+    ap = argparse.ArgumentParser(description="MothBeacon Master SSOT Rebuild & Verification Gate")
     ap.add_argument("--rebuild", action="store_true", help="Rebuild PCB, SPICE, CAD, Renders & Thermal before checking")
     ap.add_argument("--check", action="store_true", help="Run all automated verification & freshness checks (default)")
     args = ap.parse_args()

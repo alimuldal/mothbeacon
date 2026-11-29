@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Headless PyVista 3D CAD Renderer for LepiLED DIY Maxi Switch.
+Headless PyVista 3D CAD Renderer for MothBeacon.
 Run under: xvfb-run -a /tmp/lepiled-venv/bin/python mechanical_design/cad/render_cad.py
 """
 
@@ -14,7 +14,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pyvista as pv
 
-from params import LepiLEDParams
+from params import MothBeaconParams
 
 
 PART_STYLES = {
@@ -126,7 +126,7 @@ def _draw_callout(ax: plt.Axes, xy_target: tuple[float, float], xy_text: tuple[f
 
 def render_section_annotated(
     parts: dict[str, pv.PolyData],
-    p: LepiLEDParams,
+    p: MothBeaconParams,
     mass: dict[str, float],
     bounds: tuple[float, float, float, float, float, float],
     title: str,
@@ -250,7 +250,7 @@ def render_part_detail(stl_path: Path, title: str, out_path: Path, color: str = 
 
 def main() -> None:
     cad_dir = Path(__file__).resolve().parent
-    p = LepiLEDParams(process="FDM")
+    p = MothBeaconParams(process="FDM")
     verif = json.loads((cad_dir / "cad_verification.json").read_text(encoding="utf-8"))
     mass = verif["mass_budget_g"]
     parts = load_parts(cad_dir / "parts_stl")

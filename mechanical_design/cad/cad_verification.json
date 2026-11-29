@@ -1,8 +1,8 @@
 {
   "revision": "Rev 6.0 (Open-Chimney Funnel Lantern: Screened 30x30x2 mm Al Chimney, Thermal-Epoxy Stars, +X Vertical PCB, Axial Bell O-Ring & Compressing Cable Clamp)",
   "input_hashes": {
-    "params.py": "0c9bab3fcb608587",
-    "driver_pcb.kicad_pcb": "a7f1cd15daf95a27"
+    "params.py": "66981739d9b12ccb",
+    "driver_pcb.kicad_pcb": "21ce63a26c5c7f98"
   },
   "params": {
     "process": "FDM",

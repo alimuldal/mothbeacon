@@ -6,7 +6,7 @@
 	(property "Reference" "J"
 		(at 0 3.35 0)
 		(layer "F.SilkS")
-		(uuid "f50a82b6-a874-4d0e-9577-1871db4da69e")
+		(uuid "5fc3189e-c689-4436-ad0f-d04c1950055b")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -17,7 +17,7 @@
 	(property "Value" "B2B-XH-A"
 		(at 0 -4.25 0)
 		(layer "F.Fab")
-		(uuid "2e1d3151-c96a-4f32-92ea-5e6f1d892935")
+		(uuid "195517a7-1986-4278-a635-4fc203c23164")
 		(effects
 			(font
 				(size 0.5 0.5)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e49ff1b7-43d4-473e-aaa4-56977a559dfa")
+		(uuid "a3a701ea-a1b1-4d70-aeb2-1af6237d4aea")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "5a693070-5a62-425f-8b37-aa5f98acbe61")
+		(uuid "e611ebf7-92a8-4e3d-a551-cb9eb5c74c91")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -57,7 +57,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "00356d0e-4a4a-4301-ba3d-56c0c117b38d")
+		(uuid "16c6c9d3-f944-42c4-96ec-b763b424cc62")
 	)
 	(fp_line
 		(start -3.82 2.47)
@@ -67,7 +67,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "f9a2bde2-5ba9-4a19-bf19-ab4f77ea4b87")
+		(uuid "dfc49e1f-bcec-49e2-8999-b1a7f4802e06")
 	)
 	(fp_line
 		(start -1.2 2.47)
@@ -77,7 +77,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "3f66329c-a88f-4d7c-ac1a-2ee31b001122")
+		(uuid "3b347d75-a12d-4698-b2ef-fd02c003e5f5")
 	)
 	(fp_line
 		(start 3.82 -3.52)
@@ -87,7 +87,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "a23b830b-0821-4627-b28b-c93459325078")
+		(uuid "2a9598ab-5aea-4fa6-9060-4947ee35bcaa")
 	)
 	(fp_line
 		(start 3.82 2.47)
@@ -97,7 +97,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "7fd71e0e-3155-4ecc-b90b-f7ffb3d206dd")
+		(uuid "0367478f-6f89-45e3-a782-19b3ea55a9aa")
 	)
 	(fp_circle
 		(center 1.25 -2.65)
@@ -108,7 +108,7 @@
 		)
 		(fill yes)
 		(layer "F.SilkS")
-		(uuid "ca545941-7929-4f63-8c3c-ae5e3fac19af")
+		(uuid "2b5a201d-a38a-4e09-ad28-807fd4e56394")
 	)
 	(fp_line
 		(start -3.95 -3.65)
@@ -118,7 +118,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "b34c7761-8bf9-443a-af43-ecd174972da2")
+		(uuid "1d3d78c1-febe-4267-8188-3180f955f22d")
 	)
 	(fp_line
 		(start -3.95 2.6)
@@ -128,7 +128,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "2a37a84b-6421-464d-9fb2-68f259cba68a")
+		(uuid "7a8b5ca2-b8c1-43c2-b6a0-41d5aabc1727")
 	)
 	(fp_line
 		(start 3.95 -3.65)
@@ -138,7 +138,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "fd64054e-7265-4e7c-8fb2-4e6e5804c5cf")
+		(uuid "aea869d0-7496-439c-bcc7-b42b3f5e65d5")
 	)
 	(fp_line
 		(start 3.95 2.6)
@@ -148,7 +148,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "69fc5728-d26e-4523-8861-7f603f91ac9e")
+		(uuid "c593c1a4-f1c3-4c12-9715-ce36c880a90b")
 	)
 	(fp_line
 		(start -3.7 -3.4)
@@ -158,7 +158,7 @@
 			(type default)
 		)
 		(layer "F.Fab")
-		(uuid "de3bfa30-c2e6-471c-a6bf-76b6ef06dbaf")
+		(uuid "1dcbe921-34a3-4a15-8d80-8ea1ac3ed628")
 	)
 	(fp_line
 		(start -3.7 2.35)
@@ -168,7 +168,7 @@
 			(type default)
 		)
 		(layer "F.Fab")
-		(uuid "57ace04f-a095-444b-a44a-6103708b81fe")
+		(uuid "07060218-8d5f-4bbd-9a0e-474afc10eabd")
 	)
 	(fp_line
 		(start 3.7 -3.4)
@@ -178,7 +178,7 @@
 			(type default)
 		)
 		(layer "F.Fab")
-		(uuid "fb22219f-bcc0-4c4b-951b-055dcadb32da")
+		(uuid "3765eafd-9757-43e0-8a46-f20731ea9099")
 	)
 	(fp_line
 		(start 3.7 2.35)
@@ -188,7 +188,7 @@
 			(type default)
 		)
 		(layer "F.Fab")
-		(uuid "262a6847-b33e-4346-bca5-c62370a325be")
+		(uuid "3cbd4b7f-be72-496d-aeca-ff7678027c5e")
 	)
 	(pad "1" thru_hole rect
 		(at 1.25 0)
@@ -198,7 +198,7 @@
 		(remove_unused_layers no)
 		(solder_mask_margin 0.05)
 		(thermal_bridge_angle 45)
-		(uuid "df52b53e-e07e-4119-badc-be6f88d2caf5")
+		(uuid "c3118b14-1e6e-40b8-81e8-c419fa9f5460")
 	)
 	(pad "2" thru_hole oval
 		(at -1.25 0)
@@ -208,7 +208,7 @@
 		(remove_unused_layers no)
 		(solder_mask_margin 0.05)
 		(thermal_bridge_angle 45)
-		(uuid "8afd54ff-7f37-4402-b89f-338cbc9fc3ed")
+		(uuid "99d70194-af81-4f81-a8b5-d0a7a4d0f4d3")
 	)
 	(embedded_fonts no)
 )

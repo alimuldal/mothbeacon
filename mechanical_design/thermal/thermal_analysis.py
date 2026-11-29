@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Coupled First-Principles 8-Node (+ 2-Zone PCB) Thermal Analysis for LepiLED DIY Maxi Switch.
+Coupled First-Principles 8-Node (+ 2-Zone PCB) Thermal Analysis for MothBeacon.
 
 Reads exact CAD geometry from `mechanical_design/cad/cad_params.json` and electrical power
 budgets from `circuit_design/sim/outputs/sim_summary.json`.
@@ -772,7 +772,7 @@ def main() -> None:
     ax.legend(fontsize=7.2, loc="upper left")
 
     fig.suptitle(
-        f"LepiLED Thermal Margins (Open {bore_str} Sq-Duct Chimney K={k_eff_val}, Bare Mill Al ε={configs[0].chimney_eps:.2f}, Epoxied {bridge_str} Bridge {configs[0].pcb_bridge_rth_KW:.0f} K/W)",
+        f"MothBeacon Thermal Margins (Open {bore_str} Sq-Duct Chimney K={k_eff_val}, Bare Mill Al ε={configs[0].chimney_eps:.2f}, Epoxied {bridge_str} Bridge {configs[0].pcb_bridge_rth_KW:.0f} K/W)",
         fontweight="bold", fontsize=10.5,
     )
     fig.tight_layout()

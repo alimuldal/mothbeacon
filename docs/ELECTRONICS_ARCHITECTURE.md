@@ -1,4 +1,4 @@
-# LepiLED DIY Maxi Switch — Electronics Architecture
+# MothBeacon — Electronics Architecture
 
 ## 1. Overview
 

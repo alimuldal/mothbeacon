@@ -5,10 +5,10 @@
   (uuid "8bb02b33-e340-5362-8974-afdded8a1864")
   (paper "A3")
   (title_block
-    (title "LepiLED DIY Maxi Switch — Rev 4.9 (2-Reel Hybrid HASL)")
-    (date "2026-11-20")
+    (title "MothBeacon — Driver PCB (2-Reel Hybrid HASL)")
+    (date "2026-11-29")
     (rev "4.9")
-    (company "LepiLED Open-Source DIY Hardware")
+    (company "MothBeacon Open-Source Hardware")
     (comment 1 "CH224A 20V PD + 1.5A/63V Slo-Blo F1 + 2512 R7 + LM393/TL431 UVLO")
     (comment 2 "72 RefDes (41 JLCPCB SMD [2 Ext] + 11 DIY + 2 DNP + 4 M3 NPTH + 4 TP)")
   )

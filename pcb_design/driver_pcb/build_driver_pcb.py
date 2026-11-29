@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Reproducible Native KiCad 10 Generator for Board 1:
-LepiLED DIY Maxi Switch Driver & USB-C PD PCB (Rev 4.8).
+MothBeacon Driver & USB-C PD PCB (2-Reel Hybrid HASL).
 
 Rev 4.8 Architecture (Low-Hassle Full-SMD ENIG PCBA + P0 Safety & DFM Fixes):
   - Surface Finish: ENIG (eliminates 0.40 mm USB4085 HASL hole plugging & CH224A EPAD dome tilt).
@@ -1493,10 +1493,10 @@ def write_kicad_sch(syms, comp_rows):
   (uuid "{root_uuid}")
   (paper "A3")
   (title_block
-    (title "LepiLED DIY Maxi Switch — Rev 4.9 (2-Reel Hybrid HASL)")
-    (date "2026-11-20")
+    (title "MothBeacon — Driver PCB (2-Reel Hybrid HASL)")
+    (date "2026-11-29")
     (rev "4.9")
-    (company "LepiLED Open-Source DIY Hardware")
+    (company "MothBeacon Open-Source Hardware")
     (comment 1 "CH224A 20V PD + 1.5A/63V Slo-Blo F1 + 2512 R7 + LM393/TL431 UVLO")
     (comment 2 "72 RefDes (41 JLCPCB SMD [2 Ext] + 11 DIY + 2 DNP + 4 M3 NPTH + 4 TP)")
   )
@@ -2087,7 +2087,7 @@ def place_non_overlapping_silkscreen(board: pcbnew.BOARD):
 
     # Accurate J2/J3/J4 pinout legends on B.SilkS (right beside THT solder joints, 100% clear of vias!)
     board_texts = [
-        ("LEPILED REV4.9 20V-PD", 0.0, +21.75, 0.80, pcbnew.B_SilkS, True),
+        ("MOTHBEACON 20V-PD", 0.0, +21.75, 0.80, pcbnew.B_SilkS, True),
         ("1:UV+ 2:UV-", -5.20, +16.40, 0.75, pcbnew.B_SilkS, True),
         ("1:VIS+ 2:VIS-", +5.20, +16.40, 0.75, pcbnew.B_SilkS, True),
         ("1:UV 2:GND 3:VIS", -1.90, -0.10, 0.72, pcbnew.B_SilkS, True),

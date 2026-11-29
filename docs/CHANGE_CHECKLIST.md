@@ -1,4 +1,4 @@
-# LepiLED DIY Maxi Switch — Change Propagation & Verification Checklist
+# MothBeacon — Change Propagation & Verification Checklist
 
 This document defines the mandatory procedure for making, propagating, and verifying any electrical, PCB, mechanical, thermal, figure, or BOM design change in this repository so that stale cross-references, mismatched BOM/thermal finishes, out-of-date plots, CAD geometry breaches, or BOM drift are caught automatically by [verify_all.py](../verify_all.py).
 
@@ -57,7 +57,7 @@ Whenever you modify any file in the left column, you **must** execute every down
 
 ## 3. Master Automated Verification Commands
 
-Run from the repository root (`/home/alimuldal/src/lepiled`):
+Run from the repository root:
 
 ```bash
 # Fast audit (verifies ALL gates, SHA-256 input & figure hashes, Gerber NPTH/DNP copper,

@@ -1,8 +1,8 @@
 {
   "input_hashes": {
-    "render_cad.py": "57f74aae2fa7777c",
+    "render_cad.py": "f16e9c387170d4d5",
     "cad_params.json": "f53da48e595ec4f1",
-    "cad_verification.json": "ea4038494545c58e"
+    "cad_verification.json": "0fcfc020299b4bc7"
   },
   "output_figure_hashes": {
     "assembly_iso.png": "f3c96c2a251f2b22",

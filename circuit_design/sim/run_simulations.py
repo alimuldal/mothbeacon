@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-LepiLED DIY Maxi Switch (Rev 4.9 — WCH CH224A + 2-Reel Hybrid HASL PCBA + Convoy OSRAM CSLNM1 + Dual AL8860WT-7)
+MothBeacon (Rev 4.9 — WCH CH224A + 2-Reel Hybrid HASL PCBA + Convoy OSRAM CSLNM1 + Dual AL8860WT-7)
 Comprehensive SPICE + Analytic Corner Sweep + Full-Parameter Monte Carlo Suite.
 
 Verifies:
@@ -531,7 +531,7 @@ def plot_results(mc_res: dict, uvlo_res: dict):
     axes[0].plot(t_ms, i_vis, label="Ch2 Vis LED Current (mA)", color="#1f618d", lw=1.4)
     axes[0].axhline(333.3, color="gray", ls="--", lw=0.8, label="Nominal 333 mA")
     axes[0].set_ylabel("LED Current (mA)")
-    axes[0].set_title("LepiLED DIY Maxi Switch (CH224A + 2-Reel Hybrid HASL PCBA + OSRAM CSLNM1) — Mode Cycling")
+    axes[0].set_title("MothBeacon (CH224A + 2-Reel Hybrid HASL PCBA + OSRAM CSLNM1) — Mode Cycling")
     axes[0].legend(loc="upper left", fontsize=8)
     axes[0].grid(True, alpha=0.3)
 
@@ -610,7 +610,7 @@ def plot_results(mc_res: dict, uvlo_res: dict):
 
 def main():
     backend = NGSPICE if NGSPICE else "libngspice.so.0 (ctypes)"
-    print(f"=== LepiLED DIY Maxi Switch SPICE + Corner + Monte Carlo Suite (backend: {backend}) ===")
+    print(f"=== MothBeacon SPICE + Corner + Monte Carlo Suite (backend: {backend}) ===")
     cir_files = [
         "lepiled_nominal.cir",
         "lepiled_fault_uvlo_sweep.cir",
@@ -713,7 +713,7 @@ def main():
 
     summary = {
         "revision": "4.9",
-        "architecture": "LepiLED DIY Maxi Switch (WCH CH224A + 2-Reel Hybrid HASL PCBA + Convoy OSRAM CSLNM1 + Littelfuse 046801.5NRHF + Vishay 2512 R7 + Bourns SRN6045-680M + Dual AL8860WT-7)",
+        "architecture": "MothBeacon (WCH CH224A + 2-Reel Hybrid HASL PCBA + Convoy OSRAM CSLNM1 + Littelfuse 046801.5NRHF + Vishay 2512 R7 + Bourns SRN6045-680M + Dual AL8860WT-7)",
         "backend": backend,
         "all_passed": all(checks.values()),
         "input_hashes": input_hashes,

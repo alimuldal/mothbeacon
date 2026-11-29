@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "project": "LepiLED DIY Maxi Switch (Rev 4.9 — Value-Engineered 2-Reel Hybrid HASL + Convoy Osram/Luminus + Unified M3 Hardware)",
+    "project": "MothBeacon (2-Reel Hybrid HASL + Convoy Osram/Luminus + Unified M3 Hardware)",
     "milestone": "Rev 4.9",
     "generated_utc": "2026-11-20T23:10:00Z",
     "notes": "Single source of truth for Rev 4.9 SPICE simulations, KiCad 10 schematics/PCBs, thermal verification, CAD, and UK GBP BOM."
